@@ -1,0 +1,30 @@
+:root{--bg:#e9edf0;--ink:#23282d;--mute:#5b6670;--card:#fff;--amber:#e8a200;--red:#c8372d;--teal:#1f7a7a;--line:#cdd4da}
+@media(prefers-color-scheme:dark){:root{--bg:#1c2125;--ink:#e8ecef;--mute:#9aa6af;--card:#262d32;--line:#3a444b;--amber:#f2b630;--red:#e5655b;--teal:#4fb3b3}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+.hero{padding:56px 6vw 0;max-width:1000px}
+.kicker{color:var(--mute);margin:0 0 8px}
+h1{font:700 clamp(28px,5vw,48px)/1.1 "Franklin Gothic Medium","Arial Narrow",Arial,sans-serif;margin:0 0 16px;max-width:20em}
+.lead{max-width:60ch;color:var(--mute)}
+.stripe{height:6px;margin:28px 0 0;background:repeating-linear-gradient(90deg,var(--amber) 0 36px,transparent 36px 60px)}
+main{padding:0 6vw 40px;max-width:1000px}
+section{margin-top:40px}
+h2{font:600 22px "Franklin Gothic Medium","Arial Narrow",Arial,sans-serif;margin:0 0 12px}
+.note{color:var(--mute);max-width:70ch}
+.score{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.sc{background:var(--card);border-left:6px solid var(--teal);padding:14px 16px}
+.sc.warn{border-color:var(--amber)}.sc.bad{border-color:var(--red)}
+.sc b{display:block;font-size:30px}.sc span{color:var(--mute);font-size:14px}
+.wrap{overflow-x:auto;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+.row{display:grid;grid-template-columns:130px 1fr 70px;gap:10px;align-items:center;margin:5px 0;font-size:14px}
+.track{background:var(--card);height:18px}.fill{height:100%;background:var(--teal)}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.hi{background:var(--red)}.mid{background:var(--amber)}.lo{background:var(--teal)}
+.sw{display:inline-block;width:12px;height:12px;margin:0 6px 0 14px}.legend{margin:0 0 8px;font-size:14px}
+select{font:inherit;padding:4px 8px;margin-bottom:10px}
+svg{width:100%;height:auto;background:var(--card)}svg text{fill:var(--mute);font-size:11px}
+li{margin:6px 0;max-width:70ch}
+footer{padding:24px 6vw;color:var(--mute);font-size:13px}
+@media(max-width:560px){.row{grid-template-columns:96px 1fr 56px}}

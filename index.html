@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Quality Audit: Road Accident Severity in India</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="hero">
+  <p class="kicker">Data quality audit and visual analysis</p>
+  <h1>How severe are road accidents in each Indian state, and can we trust the numbers?</h1>
+  <p class="lead">Severity index = people killed per 100 accidents. We audit the data first, clean it, then rank the states.</p>
+  <div class="stripe" aria-hidden="true"></div>
+</header>
+<main>
+<section><h2>1. Audit scorecard</h2>
+  <p class="note">Sample dataset (2022, rounded and partly illustrative) with deliberate defects. Replace <code>data/accidents_raw.csv</code> with official MoRTH data to audit the real thing.</p>
+  <div id="score" class="score"></div></section>
+<section><h2>2. Issue log</h2>
+  <div class="wrap"><table id="issues"><thead><tr><th>Check</th><th>Row</th><th>State (raw)</th><th>Problem</th><th>Action</th></tr></thead><tbody></tbody></table></div></section>
+<section><h2>3. Accidents and deaths by state (cleaned)</h2>
+  <label>Show <select id="metric"><option value="accidents">Accidents</option><option value="killed">Killed</option><option value="injured">Injured</option></select></label>
+  <div id="bars"></div></section>
+<section><h2>4. Severity ranking</h2>
+  <p class="legend"><i class="sw hi"></i>High (40+) <i class="sw mid"></i>Medium (25 to 40) <i class="sw lo"></i>Low (under 25)</p>
+  <div id="sev"></div></section>
+<section><h2>5. Volume versus deaths</h2>
+  <p class="note">States far above the diagonal kill more per accident. High volume does not mean high severity.</p>
+  <div id="scatter"></div></section>
+<section><h2>6. Findings</h2><ul id="findings"></ul></section>
+</main>
+<footer>Source format: MoRTH "Road Accidents in India" and data.gov.in. Figures here are for demonstration.</footer>
+<script src="data/data.js"></script><script src="app.js"></script>
+</body></html>
